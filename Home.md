@@ -1,6 +1,6 @@
 OLS API
 
-## 1. Login
+## 1. 登录
 
 * url: `api/authentication`
 * method: `post`
@@ -22,7 +22,7 @@ OLS API
   * fail
   401
 
-## 1. Login
+## 2. 注册
 
 * url: `api/authentication/regist`
 * method: `post`
