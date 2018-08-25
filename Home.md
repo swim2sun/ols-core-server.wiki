@@ -2,7 +2,8 @@ OLS API
 
 ## 1.Register
 
-* url: `api/users`
+* url: `api/authentication`
+* method: `post`
 * request body:
 ```json
 {
@@ -11,7 +12,12 @@ OLS API
 }
 ```
 * response:
-  * status code
-```json
-
-```
+  * success
+  200
+  ```json
+  {
+    "username": "student"
+  }
+  ```
+  * fail
+  401
