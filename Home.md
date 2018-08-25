@@ -4,7 +4,6 @@ OLS API
 
 * url: `api/users`
 * request body:
-
 ```json
 {
   "name" : "",
@@ -12,12 +11,7 @@ OLS API
 }
 ```
 * response:
-
+  * status code
 ```json
-{
-  errorCode: 0,
-  result: {
-    token: "xxxxxx"
-  }
-}
+
 ```
