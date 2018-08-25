@@ -2,17 +2,16 @@ OLS API
 
 ## 1.Register
 
-url: `user/regist`
-body:
+* url: `api/users`
+* request body:
 
 ```json
 {
-  username: "",
-  password: ""
+  "name" : "",
+  "password" : ""
 }
 ```
-
-response:
+* response:
 
 ```json
 {
