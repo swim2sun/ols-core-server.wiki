@@ -7,7 +7,7 @@ OLS API
 * request body:
 ```json
 {
-  "name" : "",
+  "username" : "",
   "password" : ""
 }
 ```
@@ -29,7 +29,7 @@ OLS API
 * request body:
 ```json
 {
-  "name" : "",
+  "username" : "",
   "password" : ""
 }
 ```
