@@ -34,12 +34,16 @@ OLS API
 }
 ```
 * response:
-  * success
-  200
+  * success 200
   ```json
   {
     "username": "student"
   }
   ```
-  * fail
+  * fail 400
+  ```json
+{
+    "message": "User already exists."
+}
+  ```
   
