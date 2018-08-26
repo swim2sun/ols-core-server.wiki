@@ -42,8 +42,8 @@ OLS API
   ```
   * fail 400
   ```json
-{
+  {
     "message": "User already exists."
-}
+  }
   ```
   
